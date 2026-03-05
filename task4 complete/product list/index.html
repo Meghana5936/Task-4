@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Product Listing Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Product Listing</h1>
+
+<!-- Filter -->
+<label>Filter by Category:</label>
+<select id="categoryFilter">
+<option value="all">All</option>
+<option value="electronics">Electronics</option>
+<option value="clothing">Clothing</option>
+</select>
+
+<!-- Sort -->
+<label>Sort by Price:</label>
+<select id="sortPrice">
+<option value="default">Default</option>
+<option value="low">Low to High</option>
+<option value="high">High to Low</option>
+</select>
+
+<br><br>
+
+<div id="products"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
